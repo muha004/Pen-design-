@@ -1,6 +1,13 @@
-# Pen Design — stationery storefront
+# Pen Design — bilingual stationery storefront
 
 A responsive, minimalist storefront concept for Pen Design, built with plain HTML, CSS and JavaScript. No build step or framework required.
+
+## Languages
+
+- English and Arabic, with a visible language switch in the header.
+- Arabic automatically switches the page to right-to-left (RTL); English uses left-to-right (LTR).
+- The selected language is remembered in the visitor's browser.
+- Product cards, navigation, newsletter, shopping bag, checkout and confirmation messages are translated.
 
 ## Preview locally
 
@@ -10,7 +17,8 @@ A responsive, minimalist storefront concept for Pen Design, built with plain HTM
 ## Included
 
 - Brand palette from the supplied identity guide: `#7D3500`, `#FFE492`, `#FFE8BA`, `#F9F1E8`.
-- Yeseva One and Almarai typography.
+- Yeseva One and Almarai typography, with Almarai used for Arabic text.
+- CSS-drawn notebook cover illustrations; the acorn notebook photograph has been removed from the storefront.
 - Responsive product collection with category filters.
 - Shopping bag with quantity controls and live totals.
 - Checkout details form and demo order confirmation.
@@ -36,4 +44,4 @@ Update the `products` object in `script.js` and the product cards in `index.html
 ## Brand assets
 
 - `assets/brandmark.webp`: supplied brandmark.
-- `assets/acorn-notebook.webp`: supplied notebook product photograph.
+- Notebook product photography is intentionally not used; the notebook covers are illustrated with CSS.
